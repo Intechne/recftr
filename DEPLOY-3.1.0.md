@@ -396,4 +396,4 @@ V3.1.0 güvenlik çalışması ancak şu maddelerin tümü sağlandığında kap
 11. Storage bucket MIME/size politikaları doğru.
 12. Production fonksiyonel smoke testleri (kayıt, CMS CRUD, portal belge/etkinlik) geçiyor.
 
-Ayrıntılı bulgu/fix matrisi için `SECURITY-REPORT-V3.1.0.md` dosyasına bakın.
+Ayrıntılı pentest bulguları özel güvenlik arşivinde tutulur; kaynak depoya eklenmez. Güvenlik açığı bildirimi için `SECURITY.md` dosyasına bakın.
