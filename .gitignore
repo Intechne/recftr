@@ -33,3 +33,28 @@ exports/
 *-export.csv
 *-export.json
 *.sqlite
+# Özel güvenlik raporları ve yerel denetim çıktıları
+/SECURITY-REPORT-*.md
+/RECF-Turkiye-Pentest-*.md
+/security-reports/
+/reports/security/
+gitleaks-report.*
+*.sarif
+# Kimlik bilgileri ve özel anahtarlar
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+.npmrc
+.netrc
+# Yerel araçlar, oturumlar ve test çıktıları
+.idea/
+.vscode/
+playwright/.auth/
+playwright-report/
+test-results/
+coverage/
+*.log
+*.har
